@@ -25,11 +25,11 @@ pip install pymupdf
 ```bash
 python quires.py -i input.pdf -o output.pdf -f A5 -s 2
 ```
+input.pdf:
 <img width="1630" height="1154" alt="screenshot_2026-12-31_13-37-29" src="https://github.com/user-attachments/assets/91292b4a-9186-4f07-934f-64dccc012d2e" />
-input.pdf
 
+output.pdf:
 <img width="1491" height="992" alt="screenshot_2026-12-31_13-39-42" src="https://github.com/user-attachments/assets/c406f02e-416b-4689-8ae1-8fbe62a63222" />
-output.pdf
 
 
 ## Limitations
